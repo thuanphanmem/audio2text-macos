@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+outputs/
+settings.json
+.DS_Store
+.venv/
